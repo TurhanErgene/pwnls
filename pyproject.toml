@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pwnls"
-version = "0.1.0"
+version = "0.2.0"
 description = "ls -la with icons, a tree view, and a warning for risky files"
 readme = "README.md"
 license = { text = "MIT" }
